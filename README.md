@@ -4,7 +4,7 @@ A companion app for Football Manager 27 on Linux Mint. It reads the save you hav
 
 ## Install
 
-1. Download [the latest version](../../raw/main/download/fm27-companion_2.10.0_amd64.deb).
+1. Download [the latest version](../../raw/main/download/fm27-companion_2.11.0_amd64.deb).
 2. Double-click it and choose Install.
 3. Start Football Manager 27, load your save, open FM27 Companion and press **Load game**.
 
