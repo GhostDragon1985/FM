@@ -1,6 +1,6 @@
 # FM27 Companion
 
-A companion app for Football Manager 27 on Linux Mint. It reads the save you have open (and only changes it when you press Go beside a training focus) and shows a coach report on every player, key fixes, contracts, tactics, morale, finances and a shortlist. It never changes your save.
+A companion app for Football Manager 27 on Linux Mint. It reads the save you have open and shows a coach report on every player, key fixes, contracts, tactics, morale, finances and a shortlist. It only changes your game when you press Go beside a training focus.
 
 ## Install
 
